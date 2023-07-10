@@ -1,5 +1,6 @@
 ## Gene Function
-GDP Dissociation Inhibitor 1 (GDI1) is a gene that regulates the GDP/GTP exchange reaction of most Rab proteins by inhibiting the dissociation of GDP from them, and the subsequent binding of GTP to them. [(citation)](https://pubmed.ncbi.nlm.nih.gov/23815289/). The [Intellectual developmental disorder, X-linked 41 (XLID41)](https://www.uniprot.org/diseases/DI-00728) is caused by mutations in the GDI1 gene.
+GDP Dissociation Inhibitor 1 (GDI1) is a gene that regulates the GDP/GTP exchange reaction of most Rab proteins by inhibiting the dissociation of GDP from them, and the subsequent binding of GTP to them. 
+The Intellectual developmental disorder, X-linked 41 (XLID41) is caused by mutations in the GDI1 gene.
 
 ## Variant Effect Map (2021 ver.)
 Link to the reference paper: [A systematic genotype-phenotype map for missense variants in the human intellectual disability-associated gene GDI1](https://www.biorxiv.org/content/10.1101/2021.10.06.463360v2)
@@ -35,4 +36,7 @@ This scatter plot demonstrates the comparison of the fitness scores of both maps
 where the x-axis represents the fitness scores of the 2023 version of the map, 
 and the y-axis represents the fitness scores of the 2021 version of the map. 
 **Some scatter points are labelled, if the new and old version of the fitness score disagree with each other by more than (and equal to) 0.4**.
+
+The spearman correlation coefficients shown in the top-left corner of the plots are 0.31, 0.39, and -0.00023 for missense, nonsense, and synonymous mutations, 
+respectively. The low correlation indicates that the fitness scores of the two maps are not consistent with each other.
 
