@@ -1,2 +1,2 @@
-## Gene Information
-GDP Dissociation Inhibitor 1 (GDI1) is a gene
+## Gene Function
+GDP Dissociation Inhibitor 1 (GDI1) is a gene that regulates the GDP/GTP exchange reaction of most Rab proteins by inhibiting the dissociation of GDP from them, and the subsequent binding of GTP to them.
