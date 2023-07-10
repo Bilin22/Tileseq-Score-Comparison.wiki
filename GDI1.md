@@ -1,45 +1,71 @@
 ## Gene Function
-GDP Dissociation Inhibitor 1 (GDI1) is a gene that regulates the GDP/GTP exchange reaction of most Rab proteins by inhibiting the dissociation of GDP from them, and the subsequent binding of GTP to them. 
-The Intellectual developmental disorder, X-linked 41 (XLID41) is caused by mutations in the GDI1 gene.
+
+GDP Dissociation Inhibitor 1 (GDI1) is a gene that regulates the GDP/GTP
+exchange reaction of most Rab proteins by inhibiting the dissociation of GDP
+from them, and the subsequent binding of GTP to them.
+The Intellectual developmental disorder, X-linked 41 (XLID41) is caused by
+mutations in the GDI1 gene.
 
 ## Variant Effect Map (2021 ver.)
-Link to the reference paper: [A systematic genotype-phenotype map for missense variants in the human intellectual disability-associated gene GDI1](https://www.biorxiv.org/content/10.1101/2021.10.06.463360v2)
 
-Link to the floored fitness score file (in MAVEdb format): [score_db_2021.csv](https://github.com/Bilin22/Tileseq-Score-Comparison/files/12005252/score_db_2021.csv)
+Link to the reference
+paper: [A systematic genotype-phenotype map for missense variants in the human intellectual disability-associated gene GDI1](https://www.biorxiv.org/content/10.1101/2021.10.06.463360v2)
+
+Link to the floored fitness score file (in MAVEdb
+format): [score_db_2021.csv](https://github.com/Bilin22/Tileseq-Score-Comparison/files/12005252/score_db_2021.csv)
 
 ## Variant Effect Map (2023 ver.)
-The new version of the variant effect map of GDI1 gene is re-processed using the bioinformatics pipelines [TileseqMut](https://github.com/RyogaLi/tileseq_mutcount) and [TileseqMave](https://github.com/rothlab/tileseqMave).
-The detailed information of the updated version can be found in the following links.
 
-Link to the parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/parameters)
+The new version of the variant effect map of GDI1 gene is re-processed using the
+bioinformatics
+pipelines [TileseqMut](https://github.com/RyogaLi/tileseq_mutcount)
+and [TileseqMave](https://github.com/rothlab/tileseqMave).
+The detailed information of the updated version can be found in the following
+links.
 
-Link to the QC plots: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_QC)
+Link to the
+parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/parameters)
 
-Link to the fitness score file (in MAVEdb format): [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_scores)
+Link to the QC
+plots: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_QC)
+
+Link to the fitness score file (in MAVEdb
+format): [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_scores)
 
 ### Analysis of QC results
 
-
 ## A Comparison of the fitness scores between 2021 & 2023 version of GDI1 Maps
+
 ### Comparison of the standard error
-The comparison of the standard error of both scores is shown in the below image: ![se boxplot](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/se_boxplot.png)
-The box plot clearly displays the distribution of standard error of both maps separated by mutation types, where 
-the box width represents the sample size -- the missense mutations takes up the largest portion of GDI1 mutations, while
-the nonsense mutations takes up the least, and the box height represents the Inter Quantile Range (IQR), which is
-the difference between the 75th and 25th percentile of the standard error. Since the **IQR of the 2021 map is narrower** than the updated version
-of the map, and 2021 map standard error has a **smaller median**, we can conclude that the **2021 map is more accurate than the updated version**.
+
+The comparison of the standard error of both scores is shown in the below
+image: ![se boxplot](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/se_boxplot.png)
+The box plot clearly displays the distribution of standard error of both maps
+separated by mutation types, where
+the box width represents the sample size -- the missense mutations takes up the
+largest portion of GDI1 mutations, while
+the nonsense mutations takes up the least, and the box height represents the
+Inter Quantile Range (IQR), which is
+the difference between the 75th and 25th percentile of the standard error. Since
+the **IQR of the 2021 map is narrower** than the updated version
+of the map, and 2021 map standard error has a **smaller median**, we can
+conclude that the **2021 map is more accurate than the updated version**.
 
 ### Comparison of the fitness scores
-The comparison of the fitness scores of both maps is shown in the below image: 
+
+The comparison of the fitness scores of both maps is shown in the below image:
 ![score scatter1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/score_scatter.png)
 This scatter plot demonstrates the comparison of the fitness scores of both maps separated by mutation types, 
 where the x-axis represents the fitness scores of the 2023 version of the map, 
 and the y-axis represents the fitness scores of the 2021 version of the map. 
 **Some scatter points are labelled, if the new and old version of the fitness score disagree with each other by more than (and equal to) 0.4**.
 
-The spearman correlation coefficients shown in the top-left corner of the plots are 0.31, 0.39, and -0.00023 for missense, nonsense, and synonymous mutations, 
-respectively. The low correlation indicates that the fitness scores of the two maps are not consistent with each other. 
-
 ![score scatter2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/aa_scatter.png)
 This scatter plot is another version of the score comparison, which seperated by the wild type amino acids.
+
+The spearman correlation coefficients shown in the top-left corner of the plots are 0.31, 0.39, and -0.00023 for missense, nonsense, and synonymous mutations, 
+respectively. The low correlation indicates that the fitness scores of the two maps are not consistent with each other. 
+Additionally, the scatter points are clustered in the top half of the plot, 
+which means that the fitness scores of the 2021 version of the map are generally higher than the 2023 version of the map.
+
 
