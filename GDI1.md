@@ -7,4 +7,4 @@ Link to the reference paper: [A systematic genotype-phenotype map for missense v
 Link to the floored fitness score file (in MAVEdb format): [score_db_2021.csv](https://github.com/Bilin22/Tileseq-Score-Comparison/files/12005252/score_db_2021.csv)
 
 ## Variant Effect Map (2023 ver.)
-The new version of the variant effect map of GDI1 gene is re-processed using the bioinformatics pipelines [https://github.com/RyogaLi/tileseq_mutcount](TileseqMut) and [https://github.com/rothlab/tileseqMave](TileseqMave).
+The new version of the variant effect map of GDI1 gene is re-processed using the bioinformatics pipelines [TileseqMut](https://github.com/RyogaLi/tileseq_mutcount) and [TileseqMave](https://github.com/rothlab/tileseqMave).
