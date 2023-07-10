@@ -1,1 +1,1 @@
-## GDI1
+GDP Dissociation Inhibitor 1 (GDI1) is a gene
