@@ -9,4 +9,11 @@ Link to the floored fitness score file (in MAVEdb format): [score_db_2021.csv](h
 ## Variant Effect Map (2023 ver.)
 The new version of the variant effect map of GDI1 gene is re-processed using the bioinformatics pipelines [TileseqMut](https://github.com/RyogaLi/tileseq_mutcount) and [TileseqMave](https://github.com/rothlab/tileseqMave).
 The detailed information of the updated version can be found in the following links.
-[Parameters](../GDI1/parameters)
+
+Link to the parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/parameters)
+
+Link to the QC plots: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_QC)
+
+Link to the fitness score file (in MAVEdb format): [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_scores)
+
+## A Comparison of the fitness scores between 2021 & 2023 version of GDI1 Maps
