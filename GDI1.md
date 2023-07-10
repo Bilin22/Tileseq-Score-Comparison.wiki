@@ -16,4 +16,8 @@ Link to the QC plots: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/t
 
 Link to the fitness score file (in MAVEdb format): [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_scores)
 
+### Analysis of QC results
+
+
 ## A Comparison of the fitness scores between 2021 & 2023 version of GDI1 Maps
+The comparison of the standard error of both score is shown in the below image: ![se boxplot](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/se_boxplot.png)
