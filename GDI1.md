@@ -5,3 +5,6 @@ GDP Dissociation Inhibitor 1 (GDI1) is a gene that regulates the GDP/GTP exchang
 Link to the reference paper: [A systematic genotype-phenotype map for missense variants in the human intellectual disability-associated gene GDI1](https://www.biorxiv.org/content/10.1101/2021.10.06.463360v2)
 
 Link to the floored fitness score file (in MAVEdb format): [score_db_2021.csv](https://github.com/Bilin22/Tileseq-Score-Comparison/files/12005252/score_db_2021.csv)
+
+## Variant Effect Map (2023 ver.)
+The new version of the variant effect map of GDI1 gene is re-processed using the bioinformatics pipelines [https://github.com/RyogaLi/tileseq_mutcount](TileseqMut) and [https://github.com/rothlab/tileseqMave](TileseqMave).
