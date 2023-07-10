@@ -31,8 +31,8 @@ of the map, and 2021 map standard error has a **smaller median**, we can conclud
 ### Comparison of the fitness scores
 The comparison of the fitness scores of both maps is shown in the below image: 
 ![score scatter1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/score_scatter.png)
-This scatter demonstrates the comparison of the fitness scores of both maps separated by mutation types, 
+This scatter plot demonstrates the comparison of the fitness scores of both maps separated by mutation types, 
 where the x-axis represents the fitness scores of the 2023 version of the map, 
 and the y-axis represents the fitness scores of the 2021 version of the map. 
-Some scatter points are labelled, if the new and old version of the fitness score disagree with each other by more than (and equal to) 0.4.
+**Some scatter points are labelled, if the new and old version of the fitness score disagree with each other by more than (and equal to) 0.4**.
 
