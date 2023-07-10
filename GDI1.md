@@ -20,4 +20,11 @@ Link to the fitness score file (in MAVEdb format): [Scores](https://github.com/B
 
 
 ## A Comparison of the fitness scores between 2021 & 2023 version of GDI1 Maps
-The comparison of the standard error of both score is shown in the below image: ![se boxplot](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/se_boxplot.png)
+### Comparison of the standard error
+The comparison of the standard error of both scores is shown in the below image: ![se boxplot](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/se_boxplot.png)
+The box plot clearly displays the distribution of standard error of both maps separated by mutation types, where 
+the box width represents the sample size -- the missense mutations takes up the largest portion of GDI1 mutations, while
+the nonsense mutations takes up the least, and the box height represents the Inter Quantile Range (IQR), which is
+the difference between the 75th and 25th percentile of the standard error. Since the IQR of the 2021 map is narrower than the updated version
+of the map, and 2021 map standard error has a smaller median, we can conclude that the 2021 map is more accurate than the updated version.
+
