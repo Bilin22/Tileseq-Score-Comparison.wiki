@@ -1,7 +1,7 @@
 **Welcome to the Tileseq-Score-Comparison wiki** :octocat:
 
-!(ver2023)[https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/mavevis_SUMO1/2023ver.png]
-!(ver2019)[https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/mavevis_SUMO1/2019ver.png]
+![ver2023](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/mavevis_SUMO1/2023ver.png)
+![ver2019](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/mavevis_SUMO1/2019ver.png)
 
 This [BCB330](https://artsci.calendar.utoronto.ca/course/bcb330y1) project aims to re-evaluate the performance of variant effect maps based on different versions of MAVE pipelines 
 with respect to precision and sensitivity on reliable benchmarks.
