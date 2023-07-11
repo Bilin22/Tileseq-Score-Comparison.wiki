@@ -34,7 +34,8 @@ format): [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/
 
 ### Analysis of QC results
 
-## A Comparison of the fitness scores between 2021 & 2023 version of GDI1 Maps
+
+## Comparison of the fitness scores between 2021 & 2023 version of GDI1 Maps
 
 ### Comparison of the standard error
 
