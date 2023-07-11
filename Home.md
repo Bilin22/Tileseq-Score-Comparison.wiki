@@ -1,4 +1,4 @@
-Welcome to the Tileseq-Score-Comparison wiki :smiley:
+**Welcome to the Tileseq-Score-Comparison wiki** :smiley:
 
 ![separation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/separation.png)
 
