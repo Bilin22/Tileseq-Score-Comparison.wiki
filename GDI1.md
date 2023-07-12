@@ -33,6 +33,8 @@ Link to the fitness score file (in MAVEdb
 format): [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_scores)
 
 ### Analysis of QC results
+The coverage heatmaps for the 2023 version of the GDI1 map are shown below:
+
 
 
 ## Comparison of the fitness scores between 2021 & 2023 version of GDI1 Maps
