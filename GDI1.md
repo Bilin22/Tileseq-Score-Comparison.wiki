@@ -37,7 +37,7 @@ The coverage heatmaps for the 2023 version of the GDI1 map are shown below:
 
 
 
-## Comparison of the fitness scores between 2021 & 2023 version of GDI1 Maps
+## Comparison
 
 ### Comparison of the standard error
 

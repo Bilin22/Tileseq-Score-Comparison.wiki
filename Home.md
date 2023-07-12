@@ -1,7 +1,5 @@
 **Welcome to the Tileseq-Score-Comparison wiki** :octocat:
 
-![separation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/separation.png)
-> This plot show the overall distribution of missense (gray), as well as nonsense and synonymous (red and green) enrichment values in region 1 of SUMO1 gene.
 
 **This [BCB330](https://artsci.calendar.utoronto.ca/course/bcb330y1) project aims to re-evaluate the performance of variant effect maps based on different versions of MAVE pipelines 
 with respect to precision and sensitivity on reliable benchmarks.**
