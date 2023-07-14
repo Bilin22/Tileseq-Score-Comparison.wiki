@@ -91,10 +91,14 @@ The comparison of the fitness scores of both maps is shown in the below image:
 This scatter plot demonstrates the comparison of the fitness scores of both maps separated by mutation types, 
 where the x-axis represents the fitness scores of the 2023 version of the map, 
 and the y-axis represents the fitness scores of the 2021 version of the map. 
-**Some scatter points are labelled, if the new and old version of the fitness score disagree with each other by more than (and equal to) 0.4**.
+**Some scatter points are labelled when the new and old version of the fitness score disagree with each other by more than (and equal to) 0.4**.
 
-![score scatter2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/aa_scatter.png)
+Here is the overall comparison of the fitness scores of both maps:
+![overall score](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/overall_scatter.png)
+
 This scatter plot is another version of the score comparison, which seperated by the wild type amino acids.
+![score scatter2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/Score/output/aa_scatter.png)
+
 
 The spearman correlation coefficients shown in the top-left corner of the plots are 0.31, 0.39, and -0.00023 for missense, nonsense, and synonymous mutations, 
 respectively. The low correlation indicates that the fitness scores of the two maps are not consistent with each other. 
