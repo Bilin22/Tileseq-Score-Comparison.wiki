@@ -54,6 +54,7 @@ From the plot, we observed that 2/3 of the variants are filtered out by the freq
 and around 1/6 of the variants are filtered out by the bottleneck filters, only 1/6 of the variants passed all the filters.
 
 
+
 ## Comparison
 
 ### Comparison of the standard error
