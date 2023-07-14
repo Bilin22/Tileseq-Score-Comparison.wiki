@@ -58,14 +58,13 @@ From the log(phi) distribution plot and the synonymous-nonsense track plot shows
 nonsense variants of the GDI1 gene.
 ![log(phi) distribution](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/logphi_distribution.png)
 This bar plot shows the overall distribution of log(phi) values for missense (grey), nonsense (red), and synonymous (green) variants. We noticed that there was
-not a very good separation of the log(phi) values between the nonsense (red) and synonymous (green) variants, indicating a relatively poor performance 
+not a very clear separation of the log(phi) values between the nonsense (red) and synonymous (green) variants, indicating a relatively poor performance 
 of the GDI1 variant effect map. 
 
 
 ![synonymous-nonsense track](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/synnondiff.png)
 This line graph shows the moving averages of nonsense (red) and synonymous (green) variant enrichment values across the template sequence
 of GDI1 gene. We observed that the running averages of nonsense and synonymous variants overlapped with each other in tiles 1, 4, 7, 9, 11, 12, and 13.
-
 
 
 ## Comparison
