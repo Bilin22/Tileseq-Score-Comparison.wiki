@@ -50,7 +50,8 @@ the depth filter, the bottleneck:rep, and the bottleneck:select filter.
 * The depth filter: filtering out variants that have excessive drops in effective sequencing depth.
 * The bottleneck:rep filter: filtering out variants that had excessive replicate disagreement.
 * The bottleneck:select filter: filtering out variants that subjected to frequency drop-out in the selection condition.
-
+From the plot, we observed that 2/3 of the variants are filtered out by the frequency filter, 
+and around 1/6 of the variants are filtered out by the bottleneck filters, only 1/6 of the variants passed all the filters.
 
 
 ## Comparison
