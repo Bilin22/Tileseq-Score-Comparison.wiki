@@ -38,7 +38,9 @@ The coverage heatmaps for the 2023 version of the GDI1 map are shown below:
 ![coverage heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/coverage5_8.png)
 ![coverage heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/coverage9_12.png)
 ![coverage heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/coverage_13.png)
-
+The coverage map show marginal frequencies for all possible amino acid changes across 13 tiles in GDI1 gene. Bar plots above the heatmap 
+show the distribution of the number of variants observed per read for each tile, we observed that the variants counts are extremely low here, indicating
+a low coverage rate for GDI1. Beside the bar plot, the number of reads for each tile as well as lambda (the mean of the best fitting Poisson model for the distribution of the number variants observed in each read.) are labeled.
 
 ## Comparison
 
