@@ -50,8 +50,18 @@ the depth filter, the bottleneck:rep, and the bottleneck:select filter.
 * The depth filter: filtering out variants that have excessive drops in effective sequencing depth.
 * The bottleneck:rep filter: filtering out variants that had excessive replicate disagreement.
 * The bottleneck:select filter: filtering out variants that subjected to frequency drop-out in the selection condition.
+
 From the plot, we observed that 2/3 of the variants are filtered out by the frequency filter, 
 and around 1/6 of the variants are filtered out by the bottleneck filters, only 1/6 of the variants passed all the filters.
+
+From the log(phi) distribution plot and the synonymous-nonsense track plot shows the distribution of missense, synonymous and 
+nonsense variants of the GDI1 gene.
+![log(phi) distribution](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/logphi_distribution.png)
+
+
+![synonymous-nonsense track](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/synnondiff.png)
+This line graph shows the moving averages of nonsense (red) and synonymous (green) variant enrichment values across the template sequence
+of GDI1 gene. We observed that the running averages of nonsense and synonymous variants overlapped with each other in tiles 1, 4, 7, 9, 11, 12, and 13.
 
 
 
