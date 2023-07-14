@@ -57,6 +57,9 @@ and around 1/6 of the variants are filtered out by the bottleneck filters, only 
 From the log(phi) distribution plot and the synonymous-nonsense track plot shows the distribution of missense, synonymous and 
 nonsense variants of the GDI1 gene.
 ![log(phi) distribution](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/logphi_distribution.png)
+This bar plot shows the overall distribution of log(phi) values for missense (grey), nonsense (red), and synonymous (green) variants. We noticed that there was
+not a very good separation of the log(phi) values between the nonsense (red) and synonymous (green) variants, indicating a relatively poor performance 
+of the GDI1 variant effect map. 
 
 
 ![synonymous-nonsense track](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/synnondiff.png)
