@@ -37,7 +37,7 @@ The coverage heatmaps for the 2023 version of the GDI1 map are shown below:
 ![coverage heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/coverage1_4.png)
 ![coverage heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/coverage5_8.png)
 ![coverage heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/coverage9_12.png)
-![coverage heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/coverage13.png)
+![coverage heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/coverage13.png | width=100)
 
 
 ## Comparison
