@@ -65,4 +65,4 @@ Here is the comparison of the fitness score of both maps, separated by reference
 ![comparison_aa](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_aa.png)
 One thing worth notice is that the fitness scores of the 
 reference amino acid type Tryptophan in the newer version of the map 
-is missing since the score related to it is subjected to the filter.
+is missing since scores related to it were subjected to the filter.
