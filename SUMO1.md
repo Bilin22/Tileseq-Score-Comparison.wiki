@@ -21,15 +21,18 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 
 
 ## Comparison
-
-
-
-
 ### Comparison of the Standard Error
 
+![se_boxplot](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/se_boxplot.png)
 
 
 
 ### Comparison of the Fitness Score
 
+![overall](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_overall.png)
 
+
+![comparison_mut](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_mutation.png)
+
+
+![comparison_aa](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_aa.png)
