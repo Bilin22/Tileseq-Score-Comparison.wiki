@@ -15,3 +15,21 @@ Link to fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq-Sco
 
 Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC)
 
+
+### Analysis of the QC result
+
+
+
+## Comparison
+
+
+
+
+### Comparison of the Standard Error
+
+
+
+
+### Comparison of the Fitness Score
+
+
