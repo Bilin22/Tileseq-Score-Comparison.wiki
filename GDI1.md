@@ -85,7 +85,7 @@ largest portion of GDI1 mutations, while
 the nonsense mutations takes up the least, and the box height represents the
 Inter Quantile Range (IQR), which is
 the difference between the 75th and 25th percentile of the standard error. Since
-the **IQR of the 2019 map is narrower** than the updated version
+the **IQR of the 2021 map is narrower** than the updated version
 of the map, and 2021 map standard error has a **smaller median**, we can
 conclude that the **2021 map is more accurate than the updated version**.
 

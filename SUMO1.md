@@ -28,9 +28,18 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 
 
 ### Comparison of the Fitness Score
-
-![overall](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_overall.png)
-
+The comparison of the standard error of both scores is shown in the below
+image:![overall](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_overall.png)
+The box plot clearly displays the distribution of standard error of both maps
+separated by mutation types, where
+the box width represents the sample size -- the missense mutations takes up the
+largest portion of GDI1 mutations, while
+the nonsense and synonymous mutations takes up the least portion, and the box height represents the
+Inter Quantile Range (IQR), which is
+the difference between the 75th and 25th percentile of the standard error. Since
+the **IQR of the 2019 map is narrower** than the updated version
+of the map, and 2021 map standard error has a **relatively smaller median**, we can
+conclude that the **2021 scores are more accurate than 2023 scores**.
 
 ![comparison_mut](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_mutation.png)
 
