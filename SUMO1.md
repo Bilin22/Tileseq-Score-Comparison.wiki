@@ -43,6 +43,7 @@ The spearman correlation coefficient of the overall comparison is 0.94, despite 
 most of the points are lying of the diagonal line (y = x), indicates that the fitness scores of 
 both versions of the map are highly consistent.
 
+
 Below is another version of the score comparison, separated by mutation types:
 ![comparison_mut](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_mutation.png)
 In this 3-panel plot, some points are labelled when the difference between the two scores is larger than 0.4. By comparing the 
@@ -50,5 +51,9 @@ spearman correlation coefficient of each panel, we can observe that the correlat
 the missense variants is the highest (0.94), compared to which of nonsense variants (0.69) and synonymous variants (0.87); indicating the 
 fitness scores of the missense variants of SUMO1 are the most consistent between the two versions of the map.
 
+
 Here is the comparison of the fitness score of both maps, separated by reference amino acid types:
 ![comparison_aa](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_aa.png)
+One thing worth notice is that the fitness scores of the 
+reference amino acid type Tryptophan in the newer version of the map 
+is missing since the score related to it is subjected to the filter.
