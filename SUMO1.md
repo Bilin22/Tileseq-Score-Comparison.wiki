@@ -32,8 +32,8 @@ the nonsense and synonymous mutations takes up the least portion, and the box he
 Inter Quantile Range (IQR), which is
 the difference between the 75th and 25th percentile of the standard error. Since
 the **IQR of the 2019 map is narrower** than the updated version
-of the map, and 2021 map standard error has a **relatively smaller median**, we can
-conclude that the **2021 scores are more accurate than 2023 scores**.
+of the map, and 2019 map standard error has a **relatively smaller median**, we can
+conclude that the **2019 scores are more accurate than 2023 scores**.
 
 
 ### Comparison of the Fitness Score
