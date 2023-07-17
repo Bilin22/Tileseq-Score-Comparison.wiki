@@ -1,10 +1,15 @@
-## Gene Functions
+[//]: # (## Gene Functions)
 
-GDP Dissociation Inhibitor 1 (GDI1) is a gene that regulates the GDP/GTP
-exchange reaction of most Rab proteins by inhibiting the dissociation of GDP
-from them, and the subsequent binding of GTP to them.
-The Intellectual developmental disorder, X-linked 41 (XLID41) is caused by
-mutations in the GDI1 gene.
+[//]: # ()
+[//]: # (GDP Dissociation Inhibitor 1 &#40;GDI1&#41; is a gene that regulates the GDP/GTP)
+
+[//]: # (exchange reaction of most Rab proteins by inhibiting the dissociation of GDP)
+
+[//]: # (from them, and the subsequent binding of GTP to them.)
+
+[//]: # (The Intellectual developmental disorder, X-linked 41 &#40;XLID41&#41; is caused by)
+
+[//]: # (mutations in the GDI1 gene.)
 
 ## Variant Effect Map (2021 ver.)
 
