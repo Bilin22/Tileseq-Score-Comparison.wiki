@@ -47,6 +47,14 @@ The coverage map show marginal frequencies for all possible amino acid changes a
 show the distribution of the number of variants observed per read for each tile, we observed that the variants counts are extremely low here, indicating
 a low coverage rate for GDI1. Beside the bar plot, the number of reads for each tile as well as lambda (the mean of the best fitting Poisson model for the distribution of the number variants observed in each read) are labeled.
 
+
+The well-measuredness plot shows the change in the fraction of possible variants measured as the 
+marginal read frequency cutoff is increased:
+![well-measuredness plot](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/well_measured.png)
+We observed that solid lines are not fit to the dash line in this plot, meaning that 
+we measured less variants than expected.
+
+
 The reason for the low coverage is revealed by the filter breakdown plot:
 ![filter breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/filter.png)
 This plot shows the number of variants in each region that are filtered out by each filter, including the frequency filter, 
@@ -69,7 +77,8 @@ of the GDI1 variant effect map.
 
 ![synonymous-nonsense track](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/GDI1_2023-06-27-12-50-28_QC/synnondiff.png)
 This line graph shows the moving averages of nonsense (red) and synonymous (green) variant enrichment values across the template sequence
-of GDI1 gene. We observed that the running averages of nonsense and synonymous variants overlapped with each other in tiles 1, 4, 7, 9, 11, 12, and 13.
+of GDI1 gene. We observed that the running averages of nonsense and synonymous variants overlapped with each other in tiles 1, 4, 7, 9, 11, 12, and 13, 
+indicating some problems occurred in the selection step.
 
 
 ## Comparison
