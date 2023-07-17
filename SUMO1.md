@@ -22,7 +22,12 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 
 ![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/filtering%20breakdown.png)
 
-[//]: # (![measure]&#40;&#41;)
+![measure](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/well_measured.png)
+
+![running avg](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/running%20avg.png)
+
+![separation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/separation.png)
+
 
 ## Comparison
 ### Comparison of the Standard Error
