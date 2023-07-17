@@ -18,7 +18,16 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 
 ### Analysis of the QC result
 
+The coverage heatmaps for the 2023 version of the SUMO1 map is shown below:
 ![coverage map](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/coverage.png)
+The marginal frequencies for all amino acid changes in all tiles are demonstrated in the heatmap. And we can see the 
+distribution of variants observed in each tile. Additionally, the lambda -- the mean
+of the best fit Poisson distribution model for the distribution of the number of 
+variants observed in each read, is shown alongside the barplot: The lambda is 1.37, 0.815, and 0.907 for tile 1, 2, and 3, respectively.
+The lambda values are all close to 1, as expected. Therefore, we conclude that the coverage rate of the 2023 ver of the map is good.
+
+
+
 
 ![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/filtering%20breakdown.png)
 
