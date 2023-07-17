@@ -18,7 +18,11 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 
 ### Analysis of the QC result
 
+![coverage map](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/coverage.png)
 
+![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/filtering%20breakdown.png)
+
+[//]: # (![measure]&#40;&#41;)
 
 ## Comparison
 ### Comparison of the Standard Error
