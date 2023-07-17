@@ -28,9 +28,8 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 
 
 ### Comparison of the Fitness Score
-The comparison of the standard error of both scores is shown in the below
+The comparison of the standard error of both scores is shown in the below:
 image:![overall](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_overall.png)
-
 The box plot clearly displays the distribution of standard error of both maps
 separated by mutation types, where
 the box width represents the sample size -- the missense mutations takes up the
