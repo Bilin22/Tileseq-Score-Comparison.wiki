@@ -33,7 +33,6 @@ We observed that 70% of the variants were able to pass all filters, whereas arou
 frequency filter, and the rest 10% were subjected to bottleneck filters. Therefore, the majority of the variants were well-measured.
 
 
-![measure](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/well_measured.png)
 
 ![running avg](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/running%20avg.png)
 
