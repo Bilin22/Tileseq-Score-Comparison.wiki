@@ -120,3 +120,7 @@ Additionally, the scatter points are clustered in the top half of the plot,
 which means that the fitness scores of the 2021 version of the map are generally higher than the 2023 version of the map.
 
 
+### Moving Window Analysis
+![score](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/moving_window/output/scores.png)
+
+![spearman](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/moving_window/output/spearman.png)
