@@ -124,3 +124,9 @@ which means that the fitness scores of the 2021 version of the map are generally
 ![score](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/moving_window/output/scores.png)
 
 ![spearman](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/GDI1/moving_window/output/spearman.png)
+
+![V2019](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/moving_window/output/spearman_VARITY_2019.png)
+
+![V2023](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/moving_window/output/spearman_VARITY_2023.png)
+
+![Vall](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/moving_window/output/scores_VARITY_year.png)
