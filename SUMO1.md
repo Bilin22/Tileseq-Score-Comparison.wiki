@@ -1,8 +1,7 @@
 [//]: # (## Gene Function)
 
 ## Variant Effect Map (2019 ver.)
-Link to the reference paper: [MaveDB: an open-source platform to distribute and interpret data 
-from multiplexed assays of variant effect](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1845-6)
+Link to the reference paper: [A framework for exhaustively mapping functional missense variants](https://www.embopress.org/doi/full/10.15252/msb.20177908)
 
 
 Link to fitness score files: [Scores_2019](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Score_comparison/data)
