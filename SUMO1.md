@@ -59,6 +59,9 @@ The Legacy version of the map shows more available amino acid changes compared t
 especially near amino acid position 28, due to differences in filtering.
 ![mavevis TileseqPro](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/new_final_map.png)
 ![mavevis legacy](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/old_final_map.png)
+>A comparison of TileseqPro(above) and Legacy(bottom) version of SUMO1 heatmaps. The x-axis represents the amino acid position in protein, and the y-axis includes all possible amino acid changes. Colors used in the heatmap stand for the fitness score, where blue describes the variants which are as deleterious as full deletion; white represents synonymous-like variants, 
+> red stands for increased fitness than the wildtype residue at the given position; 
+> and yellow represents the wildtype amino acid.
 
 
 ### Comparison of the Fitness Score
