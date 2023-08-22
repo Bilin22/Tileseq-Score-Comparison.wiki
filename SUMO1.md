@@ -1,4 +1,3 @@
-[//]: # (## Gene Function)
 
 ## Variant Effect Map (Legacy)
 Link to the reference paper: [A framework for exhaustively mapping functional missense variants](https://www.embopress.org/doi/full/10.15252/msb.20177908)
@@ -89,13 +88,22 @@ Interestingly, a moving window analysis of the correlation also indicates slight
 
 
 
-### Moving Window Analysis
-![fitness score](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/moving_window/output/scores.png)
+### Moving Window Correlation between Fitness Scores and VARITY Scores
+Since SUMO1 is not a disease gene, no reference set for precision-recall analysis in terms of pathogenicity exists. 
+As an alternative evaluation approach, we analysed the correlation of fitness scores with the computational predictor 
+[VARITY](https://linkinghub.elsevier.com/retrieve/pii/S0002929721003207).  As expected, there is substantial anti-correlation between the VARITY probability of pathogenicity and fitness scores (they are scaled oppositely). 
+Disregarding the disordered region (the first 20 amino acids), 
+from position 25 to 70, the Legacy fitness scores are more anti-correlated with VARITY_R and VARITY_ER scores; 
+whereas from position 70 to the end, the new fitness scores have better anti-correlation 
+. The overall value of $\rho$ in these regions fluctuates around approximately $-0.5$.
 
-![spearman](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/moving_window/output/spearman.png)
+![VARITY R](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/spearman_VARITY_R.png)
+> Correlation between VARITY_R Scores and Fitness Scores
 
-![V2019](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/moving_window/output/spearman_VARITY_2019.png)
 
-![V2023](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/moving_window/output/spearman_VARITY_2023.png)
 
-![Vall](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/moving_window/output/scores_VARITY_year.png)
+![VARITY ER](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/spearman_VARITY_ER.png)
+> Correlation between VARITY_ER Scores and Fitness Scores
+
+> Moving window correlation between VARITY Scores and Fitness Scores. 
+> Blue line represents scores calculated by the Legacy pipeline, while red line represents updated scores calculated by the TileseqPro pipelines.
