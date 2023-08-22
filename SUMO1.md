@@ -18,7 +18,7 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 ### Observations from QC results
 
 Examining the distributions of synonymous and nonsense variant 
-enrichment ratios (log$(\phi)$) relative to marginal frequency 
+enrichment ratios (log($\phi$))relative to marginal frequency 
 reveals an acceptable separation between the two at a frequency 
 of $10^{-4}$. Given the sequencing depth of 1.5M reads per sample, this suggests an 
 ideal cutoff of 150 reads. After setting filters accordingly, approximately 
