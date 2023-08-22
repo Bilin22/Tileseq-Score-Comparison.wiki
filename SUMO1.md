@@ -107,3 +107,7 @@ whereas from position 70 to the end, the new fitness scores have better anti-cor
 
 > Moving window correlation between VARITY Scores and Fitness Scores. 
 > Blue line represents scores calculated by the Legacy pipeline, while red line represents updated scores calculated by the TileseqPro pipelines.
+
+### Conclusion
+Both version of SUMO1 maps performed similarly in terms of correlation between VARITY scores. Our updated TileseqPro pipelines used more information on generating the error estimates, whereas the harsher filtering steps in the TileseqPro pipelines caused measurement error we revealed in the variant enrichment value distribution. 
+Additionally, amino acid changes with low marginal frequencies were filtered out in the updated map while they presented in the previous version of SUMO1 map.
