@@ -7,7 +7,7 @@ Link to the reference paper: [Proactive Variant Effect Mapping to Accelerate Gen
 Link to fitness score folder: [Score_2019](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/Score_comparison/data)
 
 ### Variant Effect Map (TileseqPro)
-
+Link to the parameter: [Parameters]()
 
 
 ## Observations from QC Results
