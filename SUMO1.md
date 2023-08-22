@@ -81,28 +81,12 @@ Overall, the correlation between the fitness scores produced by the two pipeline
 
 
 
+
 Interestingly, a moving window analysis of the correlation also indicates slightly less agreement between two in the N-terminal disordered region.
 ![moving window analysis](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/spearman_score.png)
 > Moving window analysis of Spearman’s ρ between new and old scores 3 along amino acid position.
 
 
-
-
-
-
-Below is another version of the score comparison, separated by mutation types:
-![comparison_mut](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_mutation.png)
-In this 3-panel plot, some points are labelled when the difference between the two scores is larger than 0.4. By comparing the 
-spearman correlation coefficient of each panel, we can observe that the correlation coefficient of 
-the missense variants is the highest (0.94), compared to which of nonsense variants (0.69) and synonymous variants (0.87); indicating the 
-fitness scores of the missense variants of SUMO1 are the most consistent between the two versions of the map.
-
-
-Here is the comparison of the fitness score of both maps, separated by reference amino acid types:
-![comparison_aa](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_aa.png)
-One thing worth notice is that the fitness scores of the 
-reference amino acid type Tryptophan in the newer version of the map 
-is missing since scores related to it were subjected to the filter.
 
 
 ### Moving Window Analysis
