@@ -13,7 +13,20 @@ Link to the fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq
 
 Link to the QC results: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/CALM1_2023-05-11-15-58-48_QC)
 
+
 ## Observations from QC Results
+The library shows an extrapolated average number of 2 amino acid changes per clone. 
+The overall coverage appears low, with many low-frequency variants (white in the figure) or outright missing ones (gray in the figure).
+![coverage heatmap](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/coverage.png)
+> The heatmap shows marginal frequencies for each amino acid change for the re-calculated CALM1 map (Region 1).
+
+![extrapolation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/extrapolation_CALM1.png)
+> The extrapolation 
+
+
+
+
+
 
 
 ## Comparison between TileSeqPro and the Legacy pipeline
