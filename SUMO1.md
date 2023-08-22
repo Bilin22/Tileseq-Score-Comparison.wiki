@@ -19,24 +19,18 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 
 Examining the distributions of synonymous and nonsense variant 
 enrichment ratios ($\log(\phi)$) relative to marginal frequency 
-(see supplemental Fig. 1) reveals an acceptable separation between the two at a frequency 
+reveals an acceptable separation between the two at a frequency 
 of $10^{-4}$. Given the sequencing depth of 1.5M reads per sample, this suggests an 
 ideal cutoff of 150 reads. After setting filters accordingly, approximately 
 one in three variants were filtered out by the frequency filter and bottleneck filters.
-![logphi]()
-![filtering breakdown]()
+![logphi](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/logphi_bias.png)
+![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/filtering.png)
 
 
-The filtering breakdown for the 2023 version of the SUMO1 map is shown below:
-![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/filtering%20breakdown.png)
-We observed that 70% of the variants were able to pass all filters, whereas around 20% of the variants were filtered out sue to the 
-frequency filter, and the rest 10% were subjected to bottleneck filters. Therefore, the majority of the variants were well-measured.
-
-
-
-![running avg](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/running%20avg.png)
-
-![separation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC/separation.png)
+The library shows an extrapolated average number of 3.09 amino acid changes per clone. 
+Accordingly, the overall coverage appears decent, despite a small band with reduced coverage near amino acid position 28.
+![coverage](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/SUMO_coverage.png)
+![extrapolation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/Extrapolation_R1.png)
 
 
 ## Comparison
