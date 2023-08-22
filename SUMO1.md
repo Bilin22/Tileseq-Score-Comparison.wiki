@@ -24,7 +24,11 @@ of $10^{-4}$. Given the sequencing depth of 1.5M reads per sample, this suggests
 ideal cutoff of 150 reads. After setting filters accordingly, approximately 
 one in three variants were filtered out by the frequency filter and bottleneck filters.
 ![logphi](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/logphi_bias.png)
+> The log(φ) bias plot illustrates how the log(φ) values of synonymous(green) and nonsense(red) variants changing as the read frequency cutoff increasing.
 ![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/filtering.png)
+> The filtering breakdown plot show the number of SUMO1 variants in region 1 that were subjected to individual filters, including the frequency filter (excludes variants that have low marginal frequencies); the bottleneck:rep filter excludes variants 
+> have low correlation with their replicates; 
+> and the bottleneck:select filter excludes variants that have frequency drop-out in the selection condition.
 
 
 The library shows an extrapolated average number of 3.09 amino acid changes per clone. 
@@ -41,20 +45,15 @@ however, it is unlikely that many variants are more deleterious than nonsense, s
 
 
 
-## Comparison
-### Comparison of the Standard Error
-The comparison of the standard error of both scores is shown in the below:
-![se_boxplot](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/se_boxplot.png)
-The box plot clearly displays the distribution of standard error of both maps
-separated by mutation types, where
-the box width represents the sample size -- the missense mutations takes up the
-largest portion of GDI1 mutations, while
-the nonsense and synonymous mutations takes up the least portion, and the box height represents the
-Inter Quantile Range (IQR), which is
-the difference between the 75th and 25th percentile of the standard error. Since
-the **IQR of the 2019 map is narrower** than the updated version
-of the map, and 2019 map standard error has a **relatively smaller median**, we can
-conclude that the **2019 scores are more accurate than 2023 scores**.
+## Comparison between TileSeqPro and the Legacy pipeline
+A comparison of the maps created by TileSeqPro and the Legacy pipeline as 
+visualized via Mavevis is shown in the figure below.
+The first twenty amino acid are insensitive to missense mutaions in both version of variant effect maps as expected, 
+since this region of SUMO1 is intrinsically disordered.
+The Legacy version of the map shows more available amino acid changes compared to our new version, 
+especially near amino acid position 28, due to differences in filtering.
+![mavevis TileseqPro](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/new_final_map.png)
+![mavevis legacy](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/old_final_map.png)
 
 
 ### Comparison of the Fitness Score
