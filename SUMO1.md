@@ -66,13 +66,10 @@ especially near amino acid position 28, due to differences in filtering.
 > and yellow represents the wildtype amino acid.
 
 
-### Comparison of the Fitness Score
-Here shows the overall comparison of the fitness score of both maps:
-![overall](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_overall.png)
-The spearman correlation coefficient of the overall comparison is 0.94, despite a few scatter points,
-most of the points are lying of the diagonal line (y = x), indicates that the fitness scores of 
-both versions of the map are highly consistent.
-
+Missense and synonymous mutations, were assigned larger estimates of standard error by TileseqPro compared to Legacy. 
+The reason for this change might be due to the introduction of bootstrapping and more pessimistic error regularization methods.
+![SE comparison](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/standard_error.png)
+> The distribution of standard error of fitness scores produced by the Legacy (2019) Tileseq pipelines and the TileseqPro (2023) pipelines.
 
 Below is another version of the score comparison, separated by mutation types:
 ![comparison_mut](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_mutation.png)
