@@ -18,19 +18,19 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 ### Observations from QC results
 
 Examining the distributions of synonymous and nonsense variant 
-enrichment ratios (log($\phi$))relative to marginal frequency 
+enrichment ratios (log($\phi$)) relative to marginal frequency 
 reveals an acceptable separation between the two at a frequency 
 of $10^{-4}$. Given the sequencing depth of 1.5M reads per sample, this suggests an 
 ideal cutoff of 150 reads. After setting filters accordingly, approximately 
 one in three variants were filtered out by the frequency filter and bottleneck filters.
-![logphi](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/logphi_bias.png)
+![logphi](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/logphi_bias.png){width=50%}
 ![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/filtering.png)
 
 
 The library shows an extrapolated average number of 3.09 amino acid changes per clone. 
 Accordingly, the overall coverage appears decent, despite a small band with reduced coverage near amino acid position 28.
 ![coverage](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/SUMO_coverage.png)
-![extrapolation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/Extrapolation_R1.png)
+![extrapolation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/Extrapolation_R1.png){width=50%}
 
 
 ## Comparison
