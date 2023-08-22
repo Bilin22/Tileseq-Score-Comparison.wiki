@@ -1,12 +1,14 @@
 
-## Variant Effect Map (Legacy)
+## Maps
+
+### Variant Effect Map (Legacy)
 Link to the reference paper: [A framework for exhaustively mapping functional missense variants](https://www.embopress.org/doi/full/10.15252/msb.20177908)
 
 
 Link to fitness score files: [Scores_2019](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Score_comparison/data)
 
 
-## Variant Effect Map (TileseqPro)
+### Variant Effect Map (TileseqPro)
 Link to the parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Parameters)
 
 Link to fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_scores)
