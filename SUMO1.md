@@ -23,14 +23,22 @@ reveals an acceptable separation between the two at a frequency
 of $10^{-4}$. Given the sequencing depth of 1.5M reads per sample, this suggests an 
 ideal cutoff of 150 reads. After setting filters accordingly, approximately 
 one in three variants were filtered out by the frequency filter and bottleneck filters.
-![logphi](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/logphi_bias.png){ width=50% }
+![logphi](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/logphi_bias.png)
 ![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/filtering.png)
 
 
 The library shows an extrapolated average number of 3.09 amino acid changes per clone. 
 Accordingly, the overall coverage appears decent, despite a small band with reduced coverage near amino acid position 28.
 ![coverage](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/SUMO_coverage.png)
-![extrapolation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/Extrapolation_R1.png){ width=50% }
+![extrapolation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/Extrapolation_R1.png)
+
+After filter application, there is a clear separation between the enrichment values of the nonsense and synonymous variants, indicating a reliable selection assay.
+The missense variants enrichment values show a bimodal distribution, two modes are located at around -1.474 and  -0.3, 
+which are slightly smaller than the nonsense and synonymous modes, which are around -1.212 and -0.025 respectively. 
+In the case of the upper mode, this could indicate that most non-syononymous SUMO1 variants have at least a small fitness effect. For the lower mode 
+however, it is unlikely that many variants are more deleterious than nonsense, so the shift may instead be an artifact of the harsher filtering approach.
+![separation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/BCE.png)
+
 
 
 ## Comparison
