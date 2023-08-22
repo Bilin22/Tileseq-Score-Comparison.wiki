@@ -1,13 +1,13 @@
 [//]: # (## Gene Function)
 
-## Variant Effect Map (2019 ver.)
+## Variant Effect Map (Legacy)
 Link to the reference paper: [A framework for exhaustively mapping functional missense variants](https://www.embopress.org/doi/full/10.15252/msb.20177908)
 
 
 Link to fitness score files: [Scores_2019](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Score_comparison/data)
 
 
-## Variant Effect Map (2023 ver.)
+## Variant Effect Map (TileseqPro)
 Link to the parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Parameters)
 
 Link to fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_scores)
@@ -18,7 +18,7 @@ Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/
 ### Observations from QC results
 
 Examining the distributions of synonymous and nonsense variant 
-enrichment ratios ($log(\phi)$) relative to marginal frequency 
+enrichment ratios (log$(\phi)$) relative to marginal frequency 
 reveals an acceptable separation between the two at a frequency 
 of $10^{-4}$. Given the sequencing depth of 1.5M reads per sample, this suggests an 
 ideal cutoff of 150 reads. After setting filters accordingly, approximately 
