@@ -14,7 +14,7 @@ Link to fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq-Sco
 Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC)
 
 
-### Observations from QC results
+## Observations from QC results
 
 Examining the distributions of synonymous and nonsense variant 
 enrichment ratios (log(φ)) relative to marginal frequency 
@@ -88,7 +88,7 @@ Interestingly, a moving window analysis of the correlation also indicates slight
 
 
 
-### Moving Window Correlation between Fitness Scores and VARITY Scores
+## Moving Window Correlation between Fitness Scores and VARITY Scores
 Since SUMO1 is not a disease gene, no reference set for precision-recall analysis in terms of pathogenicity exists. 
 As an alternative evaluation approach, we analysed the correlation of fitness scores with the computational predictor 
 [VARITY](https://linkinghub.elsevier.com/retrieve/pii/S0002929721003207).  As expected, there is substantial anti-correlation between the VARITY probability of pathogenicity and fitness scores (they are scaled oppositely). 
@@ -108,6 +108,6 @@ whereas from position 70 to the end, the new fitness scores have better anti-cor
 > Moving window correlation between VARITY Scores and Fitness Scores. 
 > Blue line represents scores calculated by the Legacy pipeline, while red line represents updated scores calculated by the TileseqPro pipelines.
 
-### Conclusion
+## Conclusion
 Both version of SUMO1 maps performed similarly in terms of correlation between VARITY scores. Our updated TileseqPro pipelines used more information on generating the error estimates, whereas the harsher filtering steps in the TileseqPro pipelines caused measurement error we revealed in the variant enrichment value distribution. 
 Additionally, amino acid changes with low marginal frequencies were filtered out in the updated map while they presented in the previous version of SUMO1 map.
