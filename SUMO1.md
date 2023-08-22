@@ -66,10 +66,28 @@ especially near amino acid position 28, due to differences in filtering.
 > and yellow represents the wildtype amino acid.
 
 
+
 Missense and synonymous mutations, were assigned larger estimates of standard error by TileseqPro compared to Legacy. 
 The reason for this change might be due to the introduction of bootstrapping and more pessimistic error regularization methods.
 ![SE comparison](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/standard_error.png)
 > The distribution of standard error of fitness scores produced by the Legacy (2019) Tileseq pipelines and the TileseqPro (2023) pipelines.
+
+
+
+Overall, the correlation between the fitness scores produced by the two pipelines is high with Spearman's $\rho = 0.95$. 
+![correlation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/comparison_overall.png)
+![correlation mutations](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/comparison_mutation.png)
+> Scatter plots for the two versions of fitness scores of SUMO1 with missense variants in gray, nonsense variants in red and synonymous variants in green
+
+
+Interestingly, a moving window analysis of the correlation also indicates slightly less agreement between two in the N-terminal disordered region.
+![moving window analysis](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/spearman_score.png)
+> Moving window analysis of Spearman’s ρ between new and old scores 3 along amino acid position.
+
+
+
+
+
 
 Below is another version of the score comparison, separated by mutation types:
 ![comparison_mut](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/Score_comparison/output/comparison_mutation.png)
