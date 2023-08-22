@@ -80,6 +80,7 @@ Overall, the correlation between the fitness scores produced by the two pipeline
 > Scatter plots for the two versions of fitness scores of SUMO1 with missense variants in gray, nonsense variants in red and synonymous variants in green
 
 
+
 Interestingly, a moving window analysis of the correlation also indicates slightly less agreement between two in the N-terminal disordered region.
 ![moving window analysis](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/spearman_score.png)
 > Moving window analysis of Spearman’s ρ between new and old scores 3 along amino acid position.
