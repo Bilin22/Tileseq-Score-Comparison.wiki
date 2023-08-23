@@ -24,7 +24,7 @@ Accordingly, the overall coverage presented by the coverage heatmap appears low,
 > Coverage heatmap for MTHFR in A222V background.
 
 ![extrapolation for all regions](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/extrapolation_all.png)
-> The extrapolation of the number of variants per clone (λ) for Region 1 to 4 for the re-calculated MTHFR in A222V background
+> The extrapolation of the number of variants per clone (λ) for Region 1 to 4 for the re-calculated MTHFR in A222V background.
 
 
 
@@ -34,8 +34,13 @@ we observed that the separation between enrichment values improved at a frequenc
 Given the sequencing depth of 2M reads per sample, we chose a count threshold at 50 corresponding to this observation. 
 After setting filters using this setting, around half of variants were filtered out by the frequency and bottleneck filter.
 
+![log_phi bias all](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/logphi_all.png)
+> The distribution of nonsense and synonymous MTHFR variants enrichment ratio (log(φ)) relative to marginal frequency thresholds at different folate concentrations
 
 
+
+![filtering breakdown all](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/filtering_all.png)
+> The filtering breakdown for MTHFR variants in A222V background at different folate concentrations.
 
 ## Precision-recall Curve and Log-likelihood Ratio of Pathogenicity
 
