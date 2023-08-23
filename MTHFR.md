@@ -23,7 +23,9 @@ Accordingly, the overall coverage presented by the coverage heatmap appears low,
 ![coverage 2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/coverage_heatmap_nsNew_2.png)
 > Coverage heatmap for MTHFR in A222V background.
 
-![extrapolation for all regions]()
+![extrapolation for all regions](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/extrapolation_all.png)
+> The extrapolation of the number of variants per clone (λ) for Region 1 to 4 for the re-calculated MTHFR in A222V background
+
 
 
 Inspecting the distribution of nonsense and synonymous variant enrichment ratios (log(φ)) relative to marginal 
