@@ -25,8 +25,16 @@ The overall coverage appears low, with many low-frequency variants (white in the
 > Lambda refers to the mean of the best fitting Poisson distribution of the number of variants observed per read.
 
 
+Examining the distribution of synonymous and nonsense variant enrichment ratios 
+(log(φ)) relative to marginal frequency reveals that separation between log(φ) improves noticeably at a frequency of ${10}^{3.85}$. 
+Given the sequencing depth of 1.4M reads per sample, we chose a minimum read count threshold of 200. 
+After setting filters accordingly, around two third of variants were filtered out by frequency filter and bottleneck filters.
 
+![logphi bias](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/logphi_bias.png)
+> The log(φ) bias plot illustrates how the log(φ) values of synonymous(green) and nonsense(red) variants changing as the read frequency cutoff increasing.
 
+![filtering breakdown](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/filtering.png)
+> The filtering breakdown plot show the number of CALM1 variants in region 1 that were subjected to individual filters.
 
 
 
