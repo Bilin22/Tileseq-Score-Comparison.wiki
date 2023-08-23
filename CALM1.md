@@ -52,6 +52,7 @@ as almost 2/3 of variants were removed. This updated version CALM1 map could be 
 
 ![new heatmap](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/new_heatmap.png)
 > Mavevis heatmap for CALM1 fitness scores calculated by the TileseqPro pipeline.
+
 ![old heatmap](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/old_heatmap.png)
 > Mavevis heatmap for CALM1 fitness scores calculated by the Legacy pipeline.
 
