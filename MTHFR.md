@@ -5,7 +5,7 @@ The original maps were measured in two different genetic backgrounds (WT and A22
 The MTHFR variant effect maps currently deposited on MaveDB were first calculated in 2019, and last updated by 2020.
 
 ### Variant Effect Map (TileseqPro)
-
+Parameters:
 
 ## Observations from QC Results
 
