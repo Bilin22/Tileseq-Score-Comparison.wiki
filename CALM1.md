@@ -21,7 +21,9 @@ The overall coverage appears low, with many low-frequency variants (white in the
 > The heatmap shows marginal frequencies for each amino acid change for the re-calculated CALM1 map (Region 1).
 
 ![extrapolation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/extrapolation_CALM1.png)
-> The extrapolation 
+> The extrapolation of the number of variants per clone for Region 1 for the re-calculated CALM1 map, 
+> Lambda refers to the mean of the best fitting Poisson distribution of the number of variants observed per read.
+
 
 
 
