@@ -16,7 +16,12 @@ Link to reference sets: [Reference Sets](https://github.com/Bilin22/Tileseq-Scor
 
 ## Observations from QC Results
 
+The MTHFR map was subdivided into four separate mutagenesis regions, which show an extrapolated average number of 0.941, 0.769, 0.864, and 0.791 amino acid changes per clone, respectively. 
+Accordingly, the overall coverage presented by the coverage heatmap appears low, with lots of low-frequency variants, especially in Tiles 10, 18, and 19.
 
+[coverage](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/coverage_heatmap_nsNew.png)
+[coverage 2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/coverage_heatmap_nsNew_2.png)
+> Coverage heatmap for MTHFR in A222V background.
 
 
 ## Precision-recall Curve and Log-likelihood Ratio of Pathogenicity
