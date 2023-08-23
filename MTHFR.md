@@ -6,7 +6,13 @@ The original maps were measured in two different genetic backgrounds (WT and A22
 The MTHFR variant effect maps currently deposited on MaveDB were first calculated in 2019, and last updated by 2020.
 
 ### Variant Effect Map (TileseqPro)
-Parameters:
+Link to parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/Parameters)
+
+Link to QC Results: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/MTHFR_A222V_split_freq_50_QC)
+
+Link to fitness scores: [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/score_comparison/data)
+
+Link to reference sets: [Reference Sets](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/ReferenceSets)
 
 ## Observations from QC Results
 
