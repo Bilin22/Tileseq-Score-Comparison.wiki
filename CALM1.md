@@ -63,6 +63,25 @@ as almost 2/3 of variants were removed. This updated version CALM1 map could be 
 From the precision-recall curve (PRC) for both versions of the CALM1 map, 
 we observed that our updated TileseqPro version of CALM1 map outperformed the Legacy version, 
 with area under PRC 0.85 compared to 0.78, and a recall of 55% at 90% precision compared to 38% for the Legacy map.
+
+
+The transformations to log-likelihood ratio of pathogenicity for both CALM1 maps are compared in the figure below. 
+The overall shape of these LLR curves are similar, despite some small differences in fitness score ranges where LLR is positive. 
+For the updated LLR, when the fitness scores range from 0.3 to 0.8, the LLR function is positive, indicates a tendency towards pathogenicity; 
+while in the old version LLR, LLR function is positive when the fitness scores are between 0.2 and 0.7. 
+We could not infer LLRs for scores near 0, due to the absence of reference variants in those regions. 
+However, the concentration of negative reference variants in the intermediate fitness 
+range might be explained by the dominant-negative inheritance pattern for Calmodulin [floyd_proactive_2023](https://pubmed.ncbi.nlm.nih.gov/36716194/).
+One potential problem with the transformation function is the negative LLR spikes at fitness score above 1, 
+as there is no supporting reference data. 
+The spike is an artifact of the kernel density estimates and will need to be addressed in future iterations of the software.
+
+![LLR new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/New_LLR.png)
+> LLR for the re-calculated CALM1 map.
+
+![LLR old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/old_LLR.png)
+> LLR for the Legacy CALM1 map.
+
 ## Moving Window Correlation between Fitness Scores and VARITY Scores
 
 ## Conclusion
