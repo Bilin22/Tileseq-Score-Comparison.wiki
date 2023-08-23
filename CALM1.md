@@ -84,4 +84,10 @@ The spike is an artifact of the kernel density estimates and will need to be add
 
 ## Moving Window Correlation between Fitness Scores and VARITY Scores
 
+
+
+
+
+
 ## Conclusion
+Though we threw out lots of codon changes with low marginal frequencies when re-calculating the map with TileseqPro, the newer version of CALM1 map performed better in terms of gaining more precision. There is still a high correlation between both versions of CALM1 fitness scores, and the anti-correlation between VARITY scores and both version of fitness scores look similar.
