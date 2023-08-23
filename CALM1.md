@@ -46,8 +46,14 @@ This agrees with previous observations that most missense variants of CALM1 are 
 > The enrichment ratio distributions of CALM1 shows the overall distribution of missense(grey), synonymous(green), and nonsense(red) variants' enrichment values in region 1 of CALM1 gene.
 
 
-
 ## Comparison between TileSeqPro and the Legacy pipeline
+A comparison between the maps calculated via TileSeqPro and the Legacy pipeline is shown in the below figure. The impact of harsh filtering in the new map is clearly visible, 
+as almost 2/3 of variants were removed. This updated version CALM1 map could be a perfect candidate for machine learning imputation.
+
+![new heatmap](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/new_heatmap.png)
+> Mavevis heatmap for CALM1 fitness scores calculated by the TileseqPro pipeline.
+![old heatmap](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/old_heatmap.png)
+> Mavevis heatmap for CALM1 fitness scores calculated by the Legacy pipeline.
 
 ## Precision-recall Curve and Log-likelihood Ratio of Pathogenicity
 
