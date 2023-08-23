@@ -57,7 +57,12 @@ as almost 2/3 of variants were removed. This updated version CALM1 map could be 
 > Mavevis heatmap for CALM1 fitness scores calculated by the Legacy pipeline.
 
 ## Precision-recall Curve and Log-likelihood Ratio of Pathogenicity
+![PRC](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/update_PRC.png)
+> Precision-recall Curve for the 2023 and 2019 version of CALM1 maps. The black line represents the curve for 2023 map, and the red line represents the curve for 2019 map. Reference sets this PRC is a combined reference of CALM1, CALM2, and CALM3 (three identical copies of Calmodulin gene) from ClinVar and gnomAD.
 
+From the precision-recall curve (PRC) for both versions of the CALM1 map, 
+we observed that our updated TileseqPro version of CALM1 map outperformed the Legacy version, 
+with area under PRC 0.85 compared to 0.78, and a recall of 55% at 90% precision compared to 38% for the Legacy map.
 ## Moving Window Correlation between Fitness Scores and VARITY Scores
 
 ## Conclusion
