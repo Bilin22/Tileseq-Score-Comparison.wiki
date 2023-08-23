@@ -38,6 +38,14 @@ After setting filters accordingly, around two third of variants were filtered ou
 
 
 
+Following these filter settings, there is a clear separation between the enrichment values of the nonsense and synonymous variants, 
+with modes located at -1.230 and 0.001 respectively, whereas the missense variants have only one mode near 0.001 with an extended shoulder towards the low end. 
+This agrees with previous observations that most missense variants of CALM1 are not very damaging in terms of fitness [weile_framework_2017](https://www.embopress.org/doi/full/10.15252/msb.20177908).
+
+![Enrichment](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/BCE.png)
+> The enrichment ratio distributions of CALM1 shows the overall distribution of missense(grey), synonymous(green), and nonsense(red) variants' enrichment values in region 1 of CALM1 gene.
+
+
 
 ## Comparison between TileSeqPro and the Legacy pipeline
 
