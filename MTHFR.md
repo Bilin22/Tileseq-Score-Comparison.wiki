@@ -48,7 +48,30 @@ The missense variants have only one mode near 0, indicating most missense varian
 ![BCE](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/BCE_all.png)
 > Enrichment value distribution of MTHFR variants in A222V background, separated by different folate concentrations.
 
+[//]: # (mavevis heatmap)
+A comparison between the MTHFR variant effect maps calculated by 
+TileseqPro and the Legacy pipelines is shown in figures below. 
+The comparison is complicated by the fact that the maps for f12AV, f25AV, and f100AV available on MaveDB were previously 
+”flipped and floored”, i.e. any variants with scores above 1 were inverted by a f(x) = 1/x operation and 
+scores below zero were set to exactly zero. This is visible especially in the serine-rich region and regulatory domain, 
+where the maps calculated by TileseqPro pipelines show hypercomplementing variants which are not visible in the MaveDB map.
 
+![f12AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f12AV_new.png)
+
+![f25AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f25AV_new.png)
+
+![f100AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f100AV_new.png)
+
+![f200AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f200AV_new.png)
+
+
+![f12AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f12AV.png)
+
+![f125AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f25AV.png)
+
+![f100AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f100AV.png)
+
+![f200AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f200AV.png)
 
 ## Precision-recall Curve and Log-likelihood Ratio of Pathogenicity
 
