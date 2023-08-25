@@ -80,6 +80,33 @@ f200AV:
 
 ## Precision-recall Curve and Log-likelihood Ratio of Pathogenicity
 
+[//]: # (PRC)
+
+Comparing the performance of our updated TileseqPro version MTHFR maps and the Legacy version by the Precision-recall Curve, 
+the TileseqPro version outperformed the Legacy version, 
+with greater area under PRC and better recall at 90% precision. 
+Inspecting the TileseqPro version PRC, and comparing between MTHFR maps at different folate concentrations, 
+the map at 25 μg/ml (f25AV) performed the best with area under PRC of 0.93, and a recall of 75% at 90% precision.
+
+![PRC new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/new_PRC.png)
+
+![PRC old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/old_PRC.png)
+> RC for 2023 and 2021 version of MTHFR maps in A222V background, compared between different folate concentrations(f12AV, f25AV, f100AV, f200AV) 
+> using the manually curated reference sets from [Weile et al.](https://www.sciencedirect.com/science/article/pii/S0002929721001932?via%3Dihub)
+
+[//]: # (LLR)
+
+The transformation to log-likelihood ratio for TileseqPro MTHFR maps at different folate concentrations are compared in figures below.
+The overall shapes of these LLR curves are similar despite some minor differences, 
+where LLR is positive when the fitness scores range from -0.5 to 0.5, indicate a tendency towards pathogenicity. 
+Whereas LLR is negative when the fitness score is approximately between 0.8 to 1.5. There is still issues with the transformation function, 
+since in the f200AV map the negative LLR spikes at fitness scores above 1.5 with no real reference data.
+
+![LLR](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/LLR_all.png)
+
+
+
+
 
 
 ## Conclusion
