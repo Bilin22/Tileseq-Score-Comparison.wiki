@@ -1,4 +1,4 @@
-## Maps
+## MTHFR in A222V background
 
 We also re-processed maps for [MTHFR](https://www.embopress.org/doi/full/10.15252/msb.20177908).
 The original maps were measured in two different genetic backgrounds (WT and A222V) and at four different concentrations of folinic acid (12 μg/ml (f12AV), 25 μg/ml (f25AV), 
@@ -112,3 +112,5 @@ since in the f200AV map the negative LLR spikes at fitness scores above 1.5 with
 ## Conclusion
 
 The TileseqPro version of MTHFR maps outperformed our Legacy version in terms of getting more precision in classifying variants. However, the fitness scores calculated by the Legacy and TileseqPro pipelines need to be compared again after finding the non-flipped and floored scores.
+
+## MTHFR in WT background
