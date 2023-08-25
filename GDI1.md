@@ -1,23 +1,10 @@
-[//]: # (## Gene Functions)
 
-[//]: # ()
-[//]: # (GDP Dissociation Inhibitor 1 &#40;GDI1&#41; is a gene that regulates the GDP/GTP)
-
-[//]: # (exchange reaction of most Rab proteins by inhibiting the dissociation of GDP)
-
-[//]: # (from them, and the subsequent binding of GTP to them.)
-
-[//]: # (The Intellectual developmental disorder, X-linked 41 &#40;XLID41&#41; is caused by)
-
-[//]: # (mutations in the GDI1 gene.)
-
-## Variant Effect Map (2021 ver.)
+### Variant Effect Map (Legacy)
 
 Link to the reference
 paper: [A systematic genotype-phenotype map for missense variants in the human intellectual disability-associated gene GDI1](https://www.biorxiv.org/content/10.1101/2021.10.06.463360v2)
 
-Link to the floored fitness score file (in MAVEdb
-format): [score_db_2021.csv](https://github.com/Bilin22/Tileseq-Score-Comparison/files/12005252/score_db_2021.csv)
+Link to the fitness score folder: [Scores]()
 
 ## Variant Effect Map (2023 ver.)
 

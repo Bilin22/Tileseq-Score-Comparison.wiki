@@ -1,6 +1,4 @@
 
-## Maps
-
 ### Variant Effect Map (Legacy)
 Link to the reference paper: [A framework for exhaustively mapping functional missense variants](https://www.embopress.org/doi/full/10.15252/msb.20177908)
 
