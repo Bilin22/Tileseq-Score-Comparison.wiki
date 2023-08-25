@@ -110,3 +110,5 @@ since in the f200AV map the negative LLR spikes at fitness scores above 1.5 with
 
 
 ## Conclusion
+
+The TileseqPro version of MTHFR maps outperformed our Legacy version in terms of getting more precision in classifying variants. However, the fitness scores calculated by the Legacy and TileseqPro pipelines need to be compared again after finding the non-flipped and floored scores.
