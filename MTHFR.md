@@ -67,13 +67,15 @@ f100AV:
 f200AV:
 ![f200AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f200AV_new.png)
 
+> variant effect maps for MTHFR in A222V background calculated by Legacy pipelines
 
+f12AV:
 ![f12AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f12AV.png)
-
-![f125AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f25AV.png)
-
+f25AV:
+![f25AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f25AV.png)
+f100AV:
 ![f100AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f100AV.png)
-
+f200AV:
 ![f200AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f200AV.png)
 
 ## Precision-recall Curve and Log-likelihood Ratio of Pathogenicity
