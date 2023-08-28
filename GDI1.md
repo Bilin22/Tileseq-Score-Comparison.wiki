@@ -4,16 +4,14 @@
 Link to the reference
 paper: [A systematic genotype-phenotype map for missense variants in the human intellectual disability-associated gene GDI1](https://www.biorxiv.org/content/10.1101/2021.10.06.463360v2)
 
-Link to the fitness score folder: [Scores]()
+Link to the fitness score folder: [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/Score/data)
 
-## Variant Effect Map (2023 ver.)
+## Variant Effect Map (TileseqPro)
 
 The new version of the variant effect map of GDI1 gene is re-processed using the
 bioinformatics
 pipelines [TileseqMut](https://github.com/RyogaLi/tileseq_mutcount)
 and [TileseqMave](https://github.com/rothlab/tileseqMave).
-The detailed information of the updated version can be found in the following
-links.
 
 Link to the
 parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/parameters)
@@ -21,8 +19,7 @@ parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tre
 Link to the QC
 plots: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_QC)
 
-Link to the fitness score file (in MAVEdb
-format): [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_scores)
+Link to the fitness score folder: [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/GDI1/GDI1_2023-06-27-12-50-28_scores)
 
 ### Analysis of QC results
 The coverage heatmaps for the 2023 version of the GDI1 map are shown below:
