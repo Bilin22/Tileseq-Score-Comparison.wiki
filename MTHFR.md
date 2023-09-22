@@ -125,3 +125,6 @@ Link to QC Results: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tre
 Link to fitness scores: [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/WT_split/MTHFR_WT_split_2023-08-28-14-15-40_scores)
 
 Link to reference sets: [Reference Sets](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/ReferenceSets)
+
+## Observations from QC Results
+d
