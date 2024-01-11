@@ -138,6 +138,8 @@ whereas from position 70 to the end, the new fitness scores have better anti-cor
 
 ## Biochemistry Consistency Check
 ![Sumo](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/sumo_struc.png)
+This beeswarm plot shows the distribution of fitness scores for SUMO1 variants in the context of the SUMO1 structure. 
+
 
 ## Conclusion
 Both version of SUMO1 maps performed similarly in terms of correlation between VARITY scores. Our updated TileseqPro pipelines used more information on generating the error estimates, whereas the harsher filtering steps in the TileseqPro pipelines caused measurement error we revealed in the variant enrichment value distribution. 
