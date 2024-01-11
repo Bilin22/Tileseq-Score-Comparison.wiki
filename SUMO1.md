@@ -92,6 +92,8 @@ compared to the legacy version(2.8281).
 
 
 
+
+
 Missense and synonymous mutations, were assigned larger estimates of standard error by TileseqPro compared to Legacy. 
 The reason for this change might be due to the introduction of bootstrapping and more pessimistic error regularization methods.
 ![SE comparison](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/standard_error.png)
