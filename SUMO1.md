@@ -1,17 +1,28 @@
 
 ### Variant Effect Map (Legacy)
-Link to the reference paper: [A framework for exhaustively mapping functional missense variants](https://www.embopress.org/doi/full/10.15252/msb.20177908)
+link to the reference paper: [A framework for exhaustively mapping functional missense variants](https://www.embopress.org/doi/full/10.15252/msb.20177908)
 
+link to fitness score files: [Scores_2019](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Score_comparison/data)
+link(galen):/home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/urn_mavedb_00000001-b-2_scores.csv
 
-Link to fitness score files: [Scores_2019](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Score_comparison/data)
+link to mavevis heatmap(galen): /home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/old_data.pdf
 
+link to nonsense-synonymous separation histogram(galen): /home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/separation/SUMO_old_separation.pdf
+
+link to biochemistry consistency check(galen): /home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/biochemistry/SUMO1_biochemistry.pdf
 
 ### Variant Effect Map (TileseqPro)
-Link to the parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Parameters)
+link to the parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/Parameters)
+link(galen): /home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/parameters.json
 
-Link to fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_scores)
+link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC)
+link(galen):/home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/SUMO1_QC
 
-Link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC)
+link to fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_scores)
+link(galen):/home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/SUMO1_2023-05-09-16-17-21_scores
+
+link to mavevis heatmap(galen):/home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/SUMO1_2023-05-09-16-17-21_scores/select_t1_simple_aa.pdf
+
 
 
 ## Observations from QC Results
