@@ -81,6 +81,15 @@ especially near amino acid position 28, due to differences in filtering.
 > red stands for increased fitness than the wildtype residue at the given position; 
 > and yellow represents the wildtype amino acid.
 
+The comparison of the nonsense-synonymous separation between TileseqPro and the legacy pipeline
+is shown below. The newer version of the map shows a better separation since it has a greater cohen's d score(5.65)
+compared to the legacy version(2.8281).
+![separation new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/BCE.png)
+> TileseqPro version
+
+![separation legacy](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/SUMO_old_sep.png)
+> Legacy version
+
 
 
 Missense and synonymous mutations, were assigned larger estimates of standard error by TileseqPro compared to Legacy. 
