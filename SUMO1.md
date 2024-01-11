@@ -56,6 +56,8 @@ Accordingly, the overall coverage appears decent, despite a small band with redu
 > An extrapolation of the number of variants per clone for Region 1 for the re-calculated SUMO1 map, λ refers to the mean of the best fitting Poisson distribution of the number of variants observed per read.
 
 After filter application, there is a clear separation between the enrichment values of the nonsense and synonymous variants, indicating a reliable selection assay.
+The goodness of nonsense-synonymous separation is also quantified by Cohen's d score -- the difference between the means of the nonsense and synonymous distributions divided by the pooled standard deviation.
+The Cohen's d score for this map is 5.65, indicates a decent separation between the nonsense and synonymous variants.
 The missense variants enrichment values show a bimodal distribution, two modes are located at around -1.474 and  -0.3, 
 which are slightly smaller than the nonsense and synonymous modes, which are around -1.212 and -0.025 respectively. 
 In the case of the upper mode, this could indicate that most non-syononymous SUMO1 variants have at least a small fitness effect. For the lower mode 
