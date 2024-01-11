@@ -137,7 +137,7 @@ whereas from position 70 to the end, the new fitness scores have better anti-cor
 > Blue line represents scores calculated by the Legacy pipeline, while red line represents updated scores calculated by the TileseqPro pipelines.
 
 ## Biochemistry Consistency Check
-![Sumo](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_2023-05-09-16-17-21_scores/sumo_struc.png)
+![Sumo](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/sumo_struc.png)
 
 ## Conclusion
 Both version of SUMO1 maps performed similarly in terms of correlation between VARITY scores. Our updated TileseqPro pipelines used more information on generating the error estimates, whereas the harsher filtering steps in the TileseqPro pipelines caused measurement error we revealed in the variant enrichment value distribution. 
