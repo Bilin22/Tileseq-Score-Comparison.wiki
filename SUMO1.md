@@ -17,7 +17,7 @@ link to the parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Co
 
 * link(galen): /home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/parameters.json
 
-link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_2023-05-09-16-17-21_QC)
+link to the QC result: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/SUMO1/SUMO1_QC)
 
 * link(galen):/home/rothlab/bnong/tileseq/SUMO1/SUMO1_2023-05-09-15-42-18/SUMO1_QC
 
