@@ -1,12 +1,22 @@
 ## Maps
 
-### Variant Effect Map (Legacy)
+### Legacy Variant Effect Map
 
-Link to the reference paper: [Proactive Variant Effect Mapping to Accelerate Genetic Diagnosis for Pediatric Cardiac Arrest](https://www.preprints.org/manuscript/202201.0177/v2)
+reference paper: [Proactive Variant Effect Mapping to Accelerate Genetic Diagnosis for Pediatric Cardiac Arrest](https://www.preprints.org/manuscript/202201.0177/v2)
 
-Link to fitness score folder: [Score_2019](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/Score_comparison/data)
+location of the FASTQ files (on galen): `/home/rothlab/common/seq_data/tileseq/CALM1/FASTQ`
 
-### Variant Effect Map (TileseqPro)
+fitness score files: [Score_2019](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/Score_comparison/data)
+
+* location on galen: `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/urn_mavedb_00000001-c-1_scores.csv`
+
+location of mavevis heatmap(on galen):
+
+location of nonsense-synonymous separation plot(on galen):
+
+location of biochemistry consistency plot (on galen):
+
+### Updated Variant Effect Map (TileseqPro)
 Link to parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/parameters)
 
 Link to the fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/CALM1_2023-05-11-15-58-48_scores)
