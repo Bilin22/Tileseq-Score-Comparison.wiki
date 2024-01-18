@@ -1,4 +1,3 @@
-## Maps
 
 ### Legacy Variant Effect Map
 
