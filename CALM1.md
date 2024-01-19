@@ -16,11 +16,23 @@ location of nonsense-synonymous separation plot(on galen):
 location of biochemistry consistency plot (on galen):
 
 ### Updated Variant Effect Map (TileseqPro)
-Link to parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/parameters)
 
-Link to the fitness score files: [Score_2023](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/CALM1_2023-05-11-15-58-48_scores)
+location of FASTQ files (on galen): `/home/rothlab/bnong/tileseq/CALM1/FASTQ/CALM1_FASTQ_joint`
 
-Link to the QC results: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/CALM1_2023-05-11-15-58-48_QC)
+location of the mut_counts folder(on galen): `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/CALM1_2023-05-11-15-58-48_mut_count`
+
+location of parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/parameters)
+    
+* location on galen: `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/parameters.json`
+
+location of QC results: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/CALM1_2023-05-11-15-58-48_QC)
+
+* location on galen: ``
+
+location of score files: [Score_2023](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/CALM1_2023-05-11-15-58-48_scores)
+
+* location on galen: `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/CALM1_2023-05-11-15-58-48_scores`
+
 
 
 ## Observations from QC Results
