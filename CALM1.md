@@ -27,11 +27,14 @@ location of parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Co
 
 location of QC results: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/CALM1_2023-05-11-15-58-48_QC)
 
-* location on galen: ``
+* location on galen: `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/CALM1_2023-05-11-15-58-48_QC`
 
 location of score files: [Score_2023](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/CALM1/CALM1_2023-05-11-15-58-48_scores)
 
 * location on galen: `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/CALM1_2023-05-11-15-58-48_scores`
+
+location of reference set(on galen): `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/combined_reference.csv`
+
 
 
 
