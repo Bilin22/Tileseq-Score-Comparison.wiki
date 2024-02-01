@@ -9,7 +9,7 @@ fitness score files: [Score_2019](https://github.com/Bilin22/Tileseq-Score-Compa
 
 * location on galen: `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/urn_mavedb_00000001-c-1_scores.csv`
 
-location of mavevis heatmap(on galen):
+[//]: # (location of mavevis heatmap&#40;on galen&#41;:)
 
 location of nonsense-synonymous separation plot(on galen):
 
@@ -67,8 +67,13 @@ with modes located at -1.230 and 0.001 respectively, whereas the missense varian
 This agrees with previous observations that most missense variants of CALM1 are not very damaging in terms of fitness [weile_framework_2017](https://www.embopress.org/doi/full/10.15252/msb.20177908).
 
 ![Enrichment](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/BCE.png)
-> The enrichment ratio distributions of CALM1 shows the overall distribution of missense(grey), synonymous(green), and nonsense(red) variants' enrichment values in region 1 of CALM1 gene.
+> The enrichment ratio distributions of CALM1 shows the overall distribution of missense(grey), 
+> synonymous(green), and nonsense(red) variants' enrichment values in region 1 of CALM1 gene.
+> The separation between nonsense and synonymous variants is quantified by the Cohen's d score, which is 5.07.
 
+![old sep](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/old_sep.png)
+> For the CALM1 scores calculated by the legacy pipelines, 
+> the nonsense-synonymous separation is not as good as the TileseqPro, as the Cohen's d score is 1.7887.
 
 ## Comparison between TileSeqPro and the Legacy pipeline
 A comparison between the maps calculated via TileSeqPro and the Legacy pipeline is shown in the below figure. The impact of harsh filtering in the new map is clearly visible, 
