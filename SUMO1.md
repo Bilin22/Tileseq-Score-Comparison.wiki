@@ -145,7 +145,13 @@ whereas from position 70 to the end, the new fitness scores have better anti-cor
 
 ## Biochemistry Consistency Check
 ![Sumo](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/sumo_struc.png)
-This beeswarm plot shows the distribution of fitness scores for SUMO1 variants in the context of the SUMO1 structure. 
+This beeswarm plot shows the distribution of fitness scores for SUMO1 variants in the context of the SUMO1 structure, the median 
+of scores are marked by the black bar. The fitness score of mutants near the hydrophobic core of SUMO1 are the most damaging,
+which significantly lower than the hydrophilic mutants on the surface. The mutants in the burial of RBP2 also have significantly 
+lower fitness scores than the surface residues; while the fitness scores of mutants in the burial of UBC9 are not significantly 
+lower than which of the surface. These observations are consistent with the known biochemistry of SUMO1, 
+where the hydrophobic core is essential for the stability of the protein, and the surface residues are more tolerant to mutations.
+
 
 
 ## Conclusion
