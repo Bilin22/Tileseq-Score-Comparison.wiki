@@ -148,5 +148,16 @@ despite the region around the first twenty amino acids.
 > Correlation between VARITY_ER and fitness scores along all amino acid positions.
 
 
+## Biochemistry Consistency
+![CALM1_A](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/CALM1_A.png)
+
+![CALM1_b](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/CALM1_B.png)
+
+![CALM1_C](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/CALM1_C.png)
+
+![CALM1_D](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/CALM1_D.png)
+
+
+
 ## Conclusion
 Though we threw out lots of codon changes with low marginal frequencies when re-calculating the map with TileseqPro, the newer version of CALM1 map performed better in terms of gaining more precision. There is still a high correlation between both versions of CALM1 fitness scores, and the anti-correlation between VARITY scores and both version of fitness scores look similar.
