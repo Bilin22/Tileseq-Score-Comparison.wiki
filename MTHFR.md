@@ -19,11 +19,11 @@ Link to reference sets: [Reference Sets](https://github.com/Bilin22/Tileseq-Scor
 The MTHFR map was subdivided into four separate mutagenesis regions, which show an extrapolated average number of 0.941, 0.769, 0.864, and 0.791 amino acid changes per clone, respectively. 
 Accordingly, the overall coverage presented by the coverage heatmap appears low, with lots of low-frequency variants, especially in Tiles 10, 18, and 19.
 
-![coverage](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/coverage_heatmap_nsNew.png)
-![coverage 2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/coverage_heatmap_nsNew_2.png)
+![coverage](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/coverage_heatmap_nsNew.png)
+![coverage 2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/coverage_heatmap_nsNew_2.png)
 > Coverage heatmap for MTHFR in A222V background.
 
-![extrapolation for all regions](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/extrapolation_all.png)
+![extrapolation for all regions](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/extrapolation_all.png)
 > The extrapolation of the number of variants per clone (λ) for Region 1 to 4 for the re-calculated MTHFR in A222V background.
 
 
@@ -34,18 +34,18 @@ we observed that the separation between enrichment values improved at a frequenc
 Given the sequencing depth of 2M reads per sample, we chose a count threshold at 50 corresponding to this observation. 
 After setting filters using this setting, around half of variants were filtered out by the frequency and bottleneck filter.
 
-![log_phi bias all](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/logphi_all.png)
+![log_phi bias all](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/logphi_all.png)
 > The distribution of nonsense and synonymous MTHFR variants enrichment ratio (log(φ)) relative to marginal frequency thresholds at different folate concentrations
 
 
 
-![filtering breakdown all](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/filtering_all.png)
+![filtering breakdown all](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/filtering_all.png)
 > The filtering breakdown for MTHFR variants in A222V background at different folate concentrations.
 
 Following the filtering steps, there is a relatively clear separation between the enrichment values of nonsense and synonymous MTHFR variants 
 at four folate concentrations, with the 200 μg/ml folinate condition showing the best separation. The mode of nonsense variants is located around log(φ) = −0.8, and the mode for synonymous variants is located around -0.03 for region all. However, the modes vary a lot by regions: log(φ) = −0.85 for nonsense variants and log(φ) = −0.023 for synonymous variants in Region 1; log(φ) = −1.17 for nonsense variants and log(φ) = 0.084 for syn- onymous variants in Region 2; log(φ) = −1.2 for nonsense variants and log(φ) = −0.23 for synonymous variants in Region 3; and log(φ) = −0.542 and log(φ) = −0.04 for non- sense and synonymous variants in Region 4, respectively. 
 The missense variants have only one mode near 0, indicating most missense variants of MTHFR have relatively mild fitness effects.
-![BCE](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/BCE_all.png)
+![BCE](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/BCE_all.png)
 > Enrichment value distribution of MTHFR variants in A222V background, separated by different folate concentrations.
 
 [//]: # (mavevis heatmap)
@@ -59,24 +59,24 @@ where the maps calculated by TileseqPro pipelines show hypercomplementing varian
 > variant effect maps for MTHFR in A222V background calculated by TileseqPro pipelines
 
 f12AV:
-![f12AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f12AV_new.png)
+![f12AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/f12AV_new.png)
 f25AV:
-![f25AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f25AV_new.png)
+![f25AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/f25AV_new.png)
 f100AV:
-![f100AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f100AV_new.png)
+![f100AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/f100AV_new.png)
 f200AV:
-![f200AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/f200AV_new.png)
+![f200AV new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/f200AV_new.png)
 
 > variant effect maps for MTHFR in A222V background calculated by Legacy pipelines
 
 f12AV:
-![f12AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f12AV.png)
+![f12AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/MAVE_f12AV.png)
 f25AV:
-![f25AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f25AV.png)
+![f25AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/MAVE_f25AV.png)
 f100AV:
-![f100AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f100AV.png)
+![f100AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/MAVE_f100AV.png)
 f200AV:
-![f200AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/MAVE_f200AV.png)
+![f200AV old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/MAVE_f200AV.png)
 
 ## Precision-recall Curve and Log-likelihood Ratio of Pathogenicity
 
@@ -88,9 +88,9 @@ with greater area under PRC and better recall at 90% precision.
 Inspecting the TileseqPro version PRC, and comparing between MTHFR maps at different folate concentrations, 
 the map at 25 μg/ml (f25AV) performed the best with area under PRC of 0.93, and a recall of 75% at 90% precision.
 
-![PRC new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/new_PRC.png)
+![PRC new](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/new_PRC.png)
 
-![PRC old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/old_PRC.png)
+![PRC old](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/old_PRC.png)
 > RC for 2023 and 2021 version of MTHFR maps in A222V background, compared between different folate concentrations(f12AV, f25AV, f100AV, f200AV) 
 > using the manually curated reference sets from [Weile et al.](https://www.sciencedirect.com/science/article/pii/S0002929721001932?via%3Dihub)
 
@@ -102,7 +102,7 @@ where LLR is positive when the fitness scores range from -0.5 to 0.5, indicate a
 Whereas LLR is negative when the fitness score is approximately between 0.8 to 1.5. There is still issues with the transformation function, 
 since in the f200AV map the negative LLR spikes at fitness scores above 1.5 with no real reference data.
 
-![LLR](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR/MTHFR_Figures/LLR_all.png)
+![LLR](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/MTHFR_Figures/LLR_all.png)
 
 
 
