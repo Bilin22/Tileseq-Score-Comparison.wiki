@@ -39,6 +39,11 @@ one in three variants were filtered out by the frequency filter and bottleneck f
 
 ### Low Vitamin B6 Conditions
 
+In low vitamin B6 conditions, there is a relatively good separation between the enrichment values of the nonsense and synonymous variants, indicating a reliable selection assay.
+However, there are overlapping regions between the nonsense and synonymous distributions, which may lead to false positive or false negative predictions.
+The goodness of nonsense-synonymous separation is also quantified by Cohen's d score -- the difference between the means of the nonsense and synonymous distributions divided by the pooled standard deviation.
+Cohen's d scores are 3.11, 2.85, 2.23, and 2.65 for different low b6 select conditions (s0b526, s0b818, s1b607, s1b818) respectively.
+
 ![separation](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/s0526-separation.png)
 
 ![separation2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/s0b818-separation.png)
