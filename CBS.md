@@ -100,6 +100,7 @@ indicating a tendency towards pathogenicity. When the fitness scores are greater
 
 We analyzed the moving window (window size = 60) correlation of VARITY scores and fitness scores of CBS under high and low vitamin b6 conditions.
 As expected, there is an anti-correlation between these scores, and trends of the running correlation are similar in both conditions (with VARITY_R and VARITY_ER).
+We also noticed that the anti-correlation is more pronounced in the aa position from 0 to 400 than position 400 onwards.
 ![va r high](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/high-b6-varity-r.png)
 ![va er high](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/high-b6-varity-er.png)
 ![va r low](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/low-b6-varity-r.png)
