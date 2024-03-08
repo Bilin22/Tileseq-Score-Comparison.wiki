@@ -18,7 +18,7 @@ fitness scores: `/home/rothlab/bnong/tileseq/CBS-rerun/CBS-tileseq_2024-02-16-10
 Examining the distributions of synonymous and nonsense variant
 enrichment ratios (log(φ)) relative to marginal frequency
 reveals an acceptable separation between the two at a frequency
-of $10^{-4.65}$. Given the sequencing depth of $1.4 \cross 10^(6)$ reads per sample, this suggests an
+of $10^{-4.65}$. Given the sequencing depth of $1.4 \times 10^6$ reads per sample, this suggests an
 ideal cutoff of 30 reads. After setting filters accordingly, approximately
 one in three variants were filtered out by the frequency filter and bottleneck filters.
 
