@@ -9,11 +9,7 @@ fitness score files: [Score_2019](https://github.com/Bilin22/Tileseq-Score-Compa
 
 * location on galen: `/home/rothlab/bnong/tileseq/CALM1/CALM1_2023-05-11-15-23-43/urn_mavedb_00000001-c-1_scores.csv`
 
-[//]: # (location of mavevis heatmap&#40;on galen&#41;:)
 
-[//]: # (location of nonsense-synonymous separation plot&#40;on galen&#41;:)
-
-[//]: # (location of biochemistry consistency plot &#40;on galen&#41;:)
 
 ### Updated Variant Effect Map (TileseqPro)
 
