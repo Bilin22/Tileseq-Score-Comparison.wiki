@@ -53,9 +53,12 @@ Cohen's d scores are 3.11, 2.85, 2.23, and 2.65 for different low b6 select cond
 ![separation4](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/s1b818-separation.png)
 
 
-For the high vitamin B6 conditions, Cohen's d score are 2.63 and 3.01 for s400b607 and s400b818 respectively.
+
 
 ### High Vitamin B6 Conditions
+
+
+For the high vitamin B6 conditions, Cohen's d score are 2.63 and 3.01 for s400b607 and s400b818 respectively.
 ![separation5](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/s400b607-separation.png)
 
 ![separation6](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/s400b818-separation.png)
@@ -67,12 +70,21 @@ For the high vitamin B6 conditions, Cohen's d score are 2.63 and 3.01 for s400b6
 
 
 ## Precision and Recall Curves
+![prc](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/prc.png)
 
 
 
 ## Log-likelihood Ration of Pathogenicity
+![high llr](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/high_b6_LLR.png)
+
+
+![low llr](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/low_b6_LLR.png)
+
+
 
 ## Moving Window Correlation Between Fitness Scores and VARITY Scores
-
-
+![va r high](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/high-b6-varity-r.png)
+![va er high](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/high-b6-varity-er.png)
+![va r low](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/low-b6-varity-r.png)
+![va er low](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/low-b6-varity-er.png)
 
