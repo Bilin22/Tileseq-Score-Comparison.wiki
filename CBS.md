@@ -33,6 +33,14 @@ one in three variants were filtered out by the frequency filter and bottleneck f
 ![heatmap4](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/ns818-2.png)
 > The heatmap shows marginal frequencies for each amino acid change along all amino acid positions for ns818 condition
 
+
+
+
+
+
+
+
+
 # Comparison between TileseqPro and the Legacy Pipelines
 
 
