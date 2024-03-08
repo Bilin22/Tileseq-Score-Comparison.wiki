@@ -53,16 +53,12 @@ Cohen's d scores are 3.11, 2.85, 2.23, and 2.65 for different low b6 select cond
 ![separation4](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/s1b818-separation.png)
 
 
-
+For the high vitamin B6 conditions, Cohen's d score are 2.63 and 3.01 for s400b607 and s400b818 respectively.
 
 ### High Vitamin B6 Conditions
 ![separation5](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/s400b607-separation.png)
 
-
 ![separation6](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/s400b818-separation.png)
-
-
-
 
 
 
@@ -71,6 +67,8 @@ Cohen's d scores are 3.11, 2.85, 2.23, and 2.65 for different low b6 select cond
 
 
 ## Precision and Recall Curves
+
+
 
 ## Log-likelihood Ration of Pathogenicity
 
