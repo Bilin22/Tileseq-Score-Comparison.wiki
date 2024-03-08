@@ -27,6 +27,8 @@ one in three variants were filtered out by the frequency filter and bottleneck f
 ![heatmap1](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/ns526-heatmap.png)
 ![heatmap2](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/ns526-2.png)
 > The heatmap shows marginal frequencies for each amino acid change along all amino acid positions for ns526 condition
+
+
 ![heatmap3](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/ns818.png)
 ![heatmap4](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CBS/CBS-figure/ns818-2.png)
 > The heatmap shows marginal frequencies for each amino acid change along all amino acid positions for ns818 condition
