@@ -42,3 +42,9 @@ consistency_check(name = "SUMO1",
                     main.chain = "B",output.file = "sumo1-beeswarm-plot.pdf", 
                     map="SUMO1/SUMO1_2023-05-09-16-17-21_scores/select_t1_simple_aa.csv")
 ```
+- example (at command line):
+```
+Rscript biochemistry.R --name "SUMO1" --pdb "3UIP" --chain "B" --outputFile "sumo1-beeswarm-plot.pdf" "SUMO1/SUMO1_2023-05-09-16-17-21_scores/select_t1_simple_aa.csv"
+```
+- example output:
+![beeswarm](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/SUMO1/SUMO1_Figures/sumo_struc.png)
