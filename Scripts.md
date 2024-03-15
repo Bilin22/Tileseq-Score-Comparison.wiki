@@ -34,4 +34,11 @@ solvent, default = 20 [default: 50]
 0.1]
 -o, --outputFile        output PDF file name [default: beeswarm_plot.pdf]
 ```
-- example: 
+- example (at R console):
+```  
+# beeswarm plot for SUMO1 biochemistry consitency check
+consistency_check(name = "SUMO1", 
+                    pdb.acc = "3UIP", 
+                    main.chain = "B",output.file = "sumo1-beeswarm-plot.pdf", 
+                    map="SUMO1/SUMO1_2023-05-09-16-17-21_scores/select_t1_simple_aa.csv")
+```
