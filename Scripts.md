@@ -5,7 +5,7 @@ in MaveDB (on galen): `/home/rothlab/bnong/tileseq/scripts/separation.R`
 
 The script we used to check biochemistry consistency (on galen):`/home/rothlab/bnong/tileseq/scripts/biochemistry.R`
 
-`usage: biochemistry.R [--] [--help] [--opts OPTS] [--name NAME] [--pdb
+```usage: biochemistry.R [--] [--help] [--opts OPTS] [--name NAME] [--pdb
 PDB] [--chain CHAIN] [--surfaceThreshold SURFACETHRESHOLD]
 [--coreThreshold CORETHRESHOLD] [--burialThreshold
 BURIALTHRESHOLD] [--outputFile OUTPUTFILE] map
@@ -32,4 +32,4 @@ solvent, default = 20 [default: 50]
 -b, --burialThreshold   threshold for burial, default = 0.1 [default:
 0.1]
 -o, --outputFile        output PDF file name [default:
-beeswarm_plot.pdf]`
+beeswarm_plot.pdf]```
