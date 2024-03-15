@@ -34,3 +34,4 @@ solvent, default = 20 [default: 50]
 0.1]
 -o, --outputFile        output PDF file name [default: beeswarm_plot.pdf]
 ```
+- example: 
