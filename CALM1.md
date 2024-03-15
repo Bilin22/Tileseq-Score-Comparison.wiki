@@ -151,7 +151,7 @@ despite the region around the first twenty amino acids.
 
 ![CALM1_C](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/CALM1_C.png)
 
-
+![CALM1_D](https://github.com/Bilin22/Tileseq-Score-Comparison/blob/main/CALM1/CALM1_Figures/CALM1_D.png)
 
 
 
