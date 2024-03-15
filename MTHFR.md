@@ -117,14 +117,6 @@ The TileseqPro version of MTHFR maps outperformed our Legacy version in terms of
 
 We also completed reprocessing of four MTHFR maps in the WT background. 
 
-### Variant Effect Map for MTHFR in A222V background (TileseqPro)
-Link to parameters: [Parameters](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/Parameters)
 
-Link to QC Results: [QC](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/WT_split/MTHFR_WT_split_2023-08-28-14-15-40_QC)
 
-Link to fitness scores: [Scores](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/WT_split/MTHFR_WT_split_2023-08-28-14-15-40_scores)
 
-Link to reference sets: [Reference Sets](https://github.com/Bilin22/Tileseq-Score-Comparison/tree/main/MTHFR/ReferenceSets)
-
-## Observations from QC Results
-d
