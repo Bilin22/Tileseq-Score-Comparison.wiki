@@ -81,7 +81,7 @@ From the precision-recall curves for CBS maps, we noticed that both versions of 
 
 
 
-## Log-likelihood Ration of Pathogenicity
+## Log-likelihood Ratio of Pathogenicity
 The transformations to log-likelihood ratio of pathogenicity (LLR) for CBS maps under low and high vitamin b6 conditions are shown below.
 The overall shape of LLR curves are similar in both conditions: when the fitness scores range from -0.5 to 0.8, the LLR values are positive, 
 indicating a tendency towards pathogenicity. When the fitness scores are greater than 0.8, the LLR values are negative, indicating a tendency towards benignity.
